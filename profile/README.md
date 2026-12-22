@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="../img/banner-v2.jpg" alt="Lumark Labs — Games · Real-Time 3D · Software Systems" width="100%">
+  <img src="../img/banner-v3.jpg" alt="Lumark Games — Games · Real-Time 3D · Software Systems" width="100%">
 </p>
 
-<h2 align="center">Lumark Labs</h2>
+<h2 align="center">Lumark Games</h2>
 <p align="center">
   <b>Independent Game Studio &amp; Software Engineering House</b><br>
   Real-time 3D engines, multiplayer games, interactive B2B installations, mobile &amp; Linux infrastructure
@@ -61,5 +61,5 @@
 ---
 
 <p align="center">
-  <sub>Lumark Labs · Founded by <a href="https://github.com/jarnesence">Járn</a></sub>
+  <sub>Lumark Games · Founded by <a href="https://github.com/jarnesence">Járn</a></sub>
 </p>
